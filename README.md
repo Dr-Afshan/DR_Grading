@@ -3,21 +3,27 @@
 Code and reproducible experiments for the paper:
 
 > **Dual-Resolution Attention-Gated Deep Learning with Ordinal Regression for Diabetic Retinopathy Grading: A Quantified Assessment of Cross-Domain Generalization**
-> Afshan Hashmi, Tuwaiq Academy, Riyadh, Saudi Arabia.
+> Afshan Hashmi, TRDC, Tuwaiq Academy, Riyadh, Saudi Arabia.
 > arXiv: [2604.17341](https://arxiv.org/abs/2604.17341)
 
 ## What this paper is about
 
 Most published diabetic-retinopathy (DR) grading models report a single accuracy
-figure on the dataset they were trained on. This study measures what happens when
-the imaging domain changes: a model trained on a combined APTOS + Messidor-2 set
-is evaluated on a held-out Messidor-2 test split that was excluded from training
-and from all model selection.
+figure on the dataset they were trained on. This study measures how far that
+figure overstates performance on a held-out cohort. The model is trained on a
+combined set of APTOS 2019 and a training portion of Messidor-2, and evaluated on
+two splits: an in-domain APTOS validation split, and a held-out Messidor-2 test
+portion that is excluded from training and from all model selection. Because
+APTOS and Messidor-2 are separate multi-centre sources with different imaging
+characteristics, the held-out Messidor-2 split probes generalization under a
+domain change; the model has seen other Messidor-2 images in training but not
+these, and never any signal from them during model selection.
 
 The central finding is a dissociation. Quadratic weighted kappa falls from **0.882
-in-domain to 0.679 held-out**, and referable-DR sensitivity falls from 0.879 to
-**0.620** (below the 80% floor required for screening), while the within-one-grade
-rate barely moves (95.5% to 93.7%). The model keeps its *ordering* of disease
+in-domain to 0.679 held-out** for this run (0.689 +/- 0.021 across three random
+seeds), and referable-DR sensitivity falls from 0.879 to **0.620** (below the 80%
+floor required for screening), while the within-one-grade rate barely moves
+(95.5% to 93.7%). The model keeps its *ordering* of disease
 severity under domain shift but loses its *calibration* of where the grade
 boundaries lie. A multi-seed ablation additionally shows the two headline
 architectural components (the attention gate and the use of two distinct
