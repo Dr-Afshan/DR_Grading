@@ -1,0 +1,25 @@
+# Settings that reproduce the published run.
+data:
+  aptos_dir: /path/to/aptos2019-blindness-detection
+  messidor_root: /path/to/Messidor-2
+  aptos_val_fraction: 0.2
+  messidor_test_fraction: 0.3
+  seed: 42
+
+model:
+  variant: full         # b0_ce | b0_ordinal | dual_concat | full
+  head: ornn            # ornn reproduces the paper; coral adds rank monotonicity
+  fusion: truncate      # truncate reproduces the paper; project is the better option
+  dropout: 0.3
+
+train:
+  epochs: 10
+  batch_size: 16
+  lr: 1.0e-4
+  weight_decay: 0.0
+  amp: true
+  balanced_sampler: true
+
+eval:
+  bootstrap_replicates: 5000
+  referable_threshold: 2
