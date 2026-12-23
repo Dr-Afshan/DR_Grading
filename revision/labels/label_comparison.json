@@ -1,0 +1,21 @@
+{
+  "google_rows": 1748,
+  "my_rows": 1744,
+  "matched_ids": 1744,
+  "only_in_mine": 0,
+  "only_in_google": 4,
+  "ids_only_in_google": [
+    "20060411_58550_0200_pp",
+    "im002385",
+    "im003718",
+    "im004176"
+  ],
+  "gradable_flag_of_those": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "identical_grades": 1744,
+  "different_grades": 0
+}

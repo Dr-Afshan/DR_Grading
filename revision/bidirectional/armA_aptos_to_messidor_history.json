@@ -1,0 +1,77 @@
+{
+  "tag": "armA_aptos_to_messidor",
+  "best_epoch": 6,
+  "best_val_qwk": 0.8739,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.5175,
+      "train_qwk": 0.4849,
+      "val_qwk": 0.8241,
+      "seconds": 287.5
+    },
+    {
+      "epoch": 2,
+      "loss": 0.2567,
+      "train_qwk": 0.8601,
+      "val_qwk": 0.8108,
+      "seconds": 271.0
+    },
+    {
+      "epoch": 3,
+      "loss": 0.1713,
+      "train_qwk": 0.9166,
+      "val_qwk": 0.8298,
+      "seconds": 267.5
+    },
+    {
+      "epoch": 4,
+      "loss": 0.1176,
+      "train_qwk": 0.945,
+      "val_qwk": 0.8443,
+      "seconds": 275.5
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0832,
+      "train_qwk": 0.9656,
+      "val_qwk": 0.8675,
+      "seconds": 263.4
+    },
+    {
+      "epoch": 6,
+      "loss": 0.0674,
+      "train_qwk": 0.9766,
+      "val_qwk": 0.8739,
+      "seconds": 269.7
+    },
+    {
+      "epoch": 7,
+      "loss": 0.0656,
+      "train_qwk": 0.9749,
+      "val_qwk": 0.8478,
+      "seconds": 266.7
+    },
+    {
+      "epoch": 8,
+      "loss": 0.0488,
+      "train_qwk": 0.9818,
+      "val_qwk": 0.8656,
+      "seconds": 255.9
+    },
+    {
+      "epoch": 9,
+      "loss": 0.0421,
+      "train_qwk": 0.985,
+      "val_qwk": 0.8299,
+      "seconds": 265.7
+    },
+    {
+      "epoch": 10,
+      "loss": 0.033,
+      "train_qwk": 0.9907,
+      "val_qwk": 0.8534,
+      "seconds": 264.0
+    }
+  ]
+}

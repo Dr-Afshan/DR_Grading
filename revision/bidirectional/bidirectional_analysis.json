@@ -1,0 +1,406 @@
+{
+  "reports": {
+    "armA_indomain": {
+      "name": "armA_indomain",
+      "n": 262,
+      "n_referable": 107,
+      "prevalence": 0.4084,
+      "qwk": 0.8635,
+      "qwk_ci": [
+        0.824,
+        0.8994
+      ],
+      "linear_kappa": 0.7832,
+      "accuracy": 0.7824,
+      "accuracy_floor": 0.4924,
+      "within_one": 0.9389,
+      "within_one_floor": 0.8664,
+      "sensitivity": 0.9346,
+      "sensitivity_ci": [
+        0.8711,
+        0.968
+      ],
+      "specificity": 0.9355,
+      "specificity_ci": [
+        0.8853,
+        0.9646
+      ],
+      "auroc": 0.9756,
+      "auroc_ci": [
+        0.9573,
+        0.9903
+      ],
+      "brier": 0.0543,
+      "ece": 0.0415,
+      "counts": {
+        "tp": 100,
+        "fn": 7,
+        "tn": 145,
+        "fp": 10
+      },
+      "confusion": [
+        [
+          125,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          12,
+          9,
+          0,
+          1
+        ],
+        [
+          1,
+          6,
+          58,
+          4,
+          3
+        ],
+        [
+          0,
+          0,
+          4,
+          8,
+          2
+        ],
+        [
+          0,
+          0,
+          11,
+          8,
+          2
+        ]
+      ]
+    },
+    "armA_external": {
+      "name": "armA_external",
+      "n": 1744,
+      "n_referable": 457,
+      "prevalence": 0.262,
+      "qwk": 0.1868,
+      "qwk_ci": [
+        0.1473,
+        0.2269
+      ],
+      "linear_kappa": 0.1534,
+      "accuracy": 0.3968,
+      "accuracy_floor": 0.5831,
+      "within_one": 0.6003,
+      "within_one_floor": 0.9369,
+      "sensitivity": 0.6521,
+      "sensitivity_ci": [
+        0.6073,
+        0.6943
+      ],
+      "specificity": 0.5866,
+      "specificity_ci": [
+        0.5595,
+        0.6132
+      ],
+      "auroc": 0.6391,
+      "auroc_ci": [
+        0.61,
+        0.667
+      ],
+      "brier": 0.3187,
+      "ece": 0.3014,
+      "counts": {
+        "tp": 298,
+        "fn": 159,
+        "tn": 755,
+        "fp": 532
+      },
+      "confusion": [
+        [
+          552,
+          45,
+          180,
+          83,
+          157
+        ],
+        [
+          140,
+          18,
+          51,
+          30,
+          31
+        ],
+        [
+          129,
+          16,
+          91,
+          41,
+          70
+        ],
+        [
+          10,
+          0,
+          20,
+          14,
+          31
+        ],
+        [
+          4,
+          0,
+          3,
+          11,
+          17
+        ]
+      ]
+    },
+    "armB_indomain": {
+      "name": "armB_indomain",
+      "n": 262,
+      "n_referable": 69,
+      "prevalence": 0.2634,
+      "qwk": 0.6983,
+      "qwk_ci": [
+        0.599,
+        0.7778
+      ],
+      "linear_kappa": 0.5521,
+      "accuracy": 0.6031,
+      "accuracy_floor": 0.584,
+      "within_one": 0.9427,
+      "within_one_floor": 0.9351,
+      "sensitivity": 0.7536,
+      "sensitivity_ci": [
+        0.6404,
+        0.8401
+      ],
+      "specificity": 0.9275,
+      "specificity_ci": [
+        0.8819,
+        0.9563
+      ],
+      "auroc": 0.889,
+      "auroc_ci": [
+        0.8284,
+        0.9408
+      ],
+      "brier": 0.0976,
+      "ece": 0.0866,
+      "counts": {
+        "tp": 52,
+        "fn": 17,
+        "tn": 179,
+        "fp": 14
+      },
+      "confusion": [
+        [
+          104,
+          43,
+          6,
+          0,
+          0
+        ],
+        [
+          18,
+          14,
+          8,
+          0,
+          0
+        ],
+        [
+          7,
+          8,
+          31,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          7,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          2
+        ]
+      ]
+    },
+    "armB_external": {
+      "name": "armB_external",
+      "n": 3662,
+      "n_referable": 1487,
+      "prevalence": 0.4061,
+      "qwk": 0.2974,
+      "qwk_ci": [
+        0.278,
+        0.316
+      ],
+      "linear_kappa": 0.1608,
+      "accuracy": 0.2485,
+      "accuracy_floor": 0.4929,
+      "within_one": 0.595,
+      "within_one_floor": 0.8667,
+      "sensitivity": 0.9321,
+      "sensitivity_ci": [
+        0.9181,
+        0.9438
+      ],
+      "specificity": 0.3094,
+      "specificity_ci": [
+        0.2903,
+        0.3292
+      ],
+      "auroc": 0.5114,
+      "auroc_ci": [
+        0.4944,
+        0.5287
+      ],
+      "brier": 0.4206,
+      "ece": 0.423,
+      "counts": {
+        "tp": 1386,
+        "fn": 101,
+        "tn": 673,
+        "fp": 1502
+      },
+      "confusion": [
+        [
+          231,
+          396,
+          1146,
+          28,
+          4
+        ],
+        [
+          12,
+          34,
+          294,
+          29,
+          1
+        ],
+        [
+          18,
+          50,
+          566,
+          327,
+          38
+        ],
+        [
+          0,
+          20,
+          102,
+          66,
+          5
+        ],
+        [
+          2,
+          11,
+          186,
+          83,
+          13
+        ]
+      ]
+    }
+  },
+  "gaps": {
+    "armA": {
+      "name": "APTOS -> Messidor-2",
+      "qwk_gap": 0.6767,
+      "qwk_gap_ci": [
+        0.621,
+        0.7314
+      ],
+      "frac_replicates_le_zero": 0.0,
+      "sens_gap": 0.2825,
+      "sens_gap_ci": [
+        0.2062,
+        0.3383
+      ]
+    },
+    "armB": {
+      "name": "Messidor-2 -> APTOS",
+      "qwk_gap": 0.4009,
+      "qwk_gap_ci": [
+        0.3007,
+        0.4818
+      ],
+      "frac_replicates_le_zero": 0.0,
+      "sens_gap": -0.1785,
+      "sens_gap_ci": [
+        -0.2923,
+        -0.0909
+      ]
+    }
+  },
+  "gap_of_gaps": {
+    "observed": 0.2758,
+    "ci": [
+      0.1756,
+      0.3877
+    ],
+    "frac_le_zero": 0.0
+  },
+  "missed_anatomy": {
+    "armA": {
+      "n_referable": 457,
+      "n_missed": 159,
+      "missed_frac": 0.3479,
+      "missed_with_p_ge2_below_0.1": 6,
+      "missed_predicted_grade0": 143,
+      "missed_undercall_2plus": 143,
+      "mean_p_ge2_on_missed": 0.3156
+    },
+    "armB": {
+      "n_referable": 1487,
+      "n_missed": 101,
+      "missed_frac": 0.0679,
+      "missed_with_p_ge2_below_0.1": 70,
+      "missed_predicted_grade0": 20,
+      "missed_undercall_2plus": 51,
+      "mean_p_ge2_on_missed": 0.1199
+    }
+  },
+  "oracle_sweep": {
+    "armA": {
+      "meets_80_95": false,
+      "at_sens80": {
+        "threshold": 0.3397,
+        "sensitivity": 0.8009,
+        "specificity": 0.3776
+      },
+      "at_sens90": {
+        "threshold": 0.2302,
+        "sensitivity": 0.9015,
+        "specificity": 0.2036
+      },
+      "youden": {
+        "threshold": 0.5967,
+        "sensitivity": 0.6302,
+        "specificity": 0.6232
+      },
+      "max_spec_at_sens_ge_80": 0.3776
+    },
+    "armB": {
+      "meets_80_95": false,
+      "at_sens80": {
+        "threshold": 0.906,
+        "sensitivity": 0.8016,
+        "specificity": 0.3885
+      },
+      "at_sens90": {
+        "threshold": 0.7213,
+        "sensitivity": 0.9005,
+        "specificity": 0.3572
+      },
+      "youden": {
+        "threshold": 0.6379,
+        "sensitivity": 0.9213,
+        "specificity": 0.3448
+      },
+      "max_spec_at_sens_ge_80": 0.3885
+    }
+  }
+}

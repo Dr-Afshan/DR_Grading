@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "replicates": 5000,
+  "results": {
+    "auroc_gap_A": {
+      "estimate": 0.3365,
+      "ci": [
+        0.304,
+        0.3695
+      ]
+    },
+    "auroc_gap_B": {
+      "estimate": 0.3776,
+      "ci": [
+        0.3122,
+        0.433
+      ]
+    },
+    "auroc_gap_difference": {
+      "estimate": -0.0411,
+      "ci": [
+        -0.1059,
+        0.0352
+      ]
+    },
+    "qwk_gap_A": {
+      "estimate": 0.6767,
+      "ci": [
+        0.6208,
+        0.7305
+      ]
+    },
+    "qwk_gap_B": {
+      "estimate": 0.4009,
+      "ci": [
+        0.3043,
+        0.4819
+      ]
+    },
+    "qwk_gap_difference": {
+      "estimate": 0.2758,
+      "ci": [
+        0.1756,
+        0.3887
+      ]
+    }
+  }
+}

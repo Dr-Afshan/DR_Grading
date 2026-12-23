@@ -1,0 +1,5 @@
+cut,sensitivity,specificity,partition
+>=1,0.991,0.82,aptos_test
+>=2,0.96,0.92,aptos_test
+>=3,0.314,0.994,aptos_test
+>=4,0.152,0.994,aptos_test

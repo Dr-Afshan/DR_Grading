@@ -1,0 +1,206 @@
+{
+  "aptos_test": {
+    "label": "APTOS held-out test",
+    "n": 550,
+    "n_referable": 223,
+    "qwk": 0.8752,
+    "linear_kappa": 0.813,
+    "accuracy": 0.8145,
+    "within_one_grade": 0.9436,
+    "within_one_grade_constant_floor": 0.8673,
+    "constant_grade_achieving_floor": 1,
+    "sensitivity": [
+      0.96,
+      0.925,
+      0.979
+    ],
+    "specificity": [
+      0.92,
+      0.886,
+      0.945
+    ],
+    "counts": {
+      "tp": 214,
+      "fn": 9,
+      "tn": 301,
+      "fp": 26
+    },
+    "auroc": [
+      0.9821,
+      0.9725,
+      0.9899
+    ],
+    "auroc_bootstrap_replicates": 5000,
+    "brier": 0.056,
+    "ece_10bin": 0.052,
+    "cut_points": [
+      {
+        "cut": ">=1",
+        "sensitivity": 0.991,
+        "specificity": 0.82
+      },
+      {
+        "cut": ">=2",
+        "sensitivity": 0.96,
+        "specificity": 0.92
+      },
+      {
+        "cut": ">=3",
+        "sensitivity": 0.314,
+        "specificity": 0.994
+      },
+      {
+        "cut": ">=4",
+        "sensitivity": 0.152,
+        "specificity": 0.994
+      }
+    ],
+    "confusion_matrix": [
+      [
+        267,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        30,
+        24,
+        0,
+        1
+      ],
+      [
+        2,
+        4,
+        119,
+        15,
+        10
+      ],
+      [
+        0,
+        0,
+        11,
+        13,
+        5
+      ],
+      [
+        0,
+        3,
+        14,
+        8,
+        19
+      ]
+    ]
+  },
+  "messidor_eval": {
+    "label": "Messidor-2 zero-shot",
+    "n": 1744,
+    "n_referable": 457,
+    "qwk": 0.4295,
+    "linear_kappa": 0.3027,
+    "accuracy": 0.5722,
+    "within_one_grade": 0.7993,
+    "within_one_grade_constant_floor": 0.9369,
+    "constant_grade_achieving_floor": 1,
+    "sensitivity": [
+      0.411,
+      0.367,
+      0.457
+    ],
+    "specificity": [
+      0.889,
+      0.871,
+      0.905
+    ],
+    "counts": {
+      "tp": 188,
+      "fn": 269,
+      "tn": 1144,
+      "fp": 143
+    },
+    "auroc": [
+      0.7547,
+      0.7272,
+      0.7813
+    ],
+    "auroc_bootstrap_replicates": 5000,
+    "brier": 0.1888,
+    "ece_10bin": 0.1665,
+    "cut_points": [
+      {
+        "cut": ">=1",
+        "sensitivity": 0.514,
+        "specificity": 0.854
+      },
+      {
+        "cut": ">=2",
+        "sensitivity": 0.411,
+        "specificity": 0.889
+      },
+      {
+        "cut": ">=3",
+        "sensitivity": 0.074,
+        "specificity": 0.996
+      },
+      {
+        "cut": ">=4",
+        "sensitivity": 0.031,
+        "specificity": 0.998
+      }
+    ],
+    "confusion_matrix": [
+      [
+        872,
+        33,
+        108,
+        3,
+        1
+      ],
+      [
+        227,
+        12,
+        30,
+        0,
+        1
+      ],
+      [
+        210,
+        45,
+        91,
+        1,
+        0
+      ],
+      [
+        6,
+        2,
+        50,
+        13,
+        4
+      ],
+      [
+        6,
+        0,
+        13,
+        6,
+        10
+      ]
+    ]
+  },
+  "contrasts": {
+    "qwk_difference": 0.4457,
+    "auroc_difference": 0.2274,
+    "sensitivity_difference": [
+      0.548,
+      0.491,
+      0.596
+    ],
+    "specificity_difference": [
+      0.032,
+      -0.006,
+      0.062
+    ],
+    "brier_difference": 0.1328,
+    "ece_difference": 0.1145
+  }
+}
