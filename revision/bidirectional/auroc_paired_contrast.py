@@ -38,6 +38,6 @@ draw = lambda D: np.r_[rng.integers(0, D["n"], D["n"]), rng.integers(D["n"], D["
 obs = stats(np.arange(P["N"]), np.arange(M["N"]))
 R = np.array([stats(draw(P), draw(M)) for _ in range(B)])
 names = ["auroc_gap_A", "auroc_gap_B", "auroc_gap_difference", "qwk_gap_A", "qwk_gap_B", "qwk_gap_difference"]
-res = {n: dict(estimate=round(o, 4), ci=[round(x, 4) for x in np.percentile(R[:, i], [2.5, 97.5])]) for i, (n, o) in enumerate(zip(names, obs))}
+res = {n: dict(estimate=round(o, 6), ci=[round(x, 6) for x in np.percentile(R[:, i], [2.5, 97.5])]) for i, (n, o) in enumerate(zip(names, obs))}
 json.dump(dict(seed=SEED, replicates=B, results=res), open("paired_contrasts.json", "w"), indent=2)
 print(json.dumps(res, indent=1))

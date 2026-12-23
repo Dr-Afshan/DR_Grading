@@ -28,8 +28,8 @@ The loss from APTOS to Messidor-2 remains without matching. The loss from Messid
 
 ## Limits
 
-- Each model was fitted once. Run-to-run variability is not estimated.
-- The pooled Messidor-2 split is not examination-disjoint.
+- The comparisons use one retained fit per configuration. Variability between runs is not estimated.
+- The pooled Messidor-2 split is not examination-disjoint, under fellow-eye pairs inferred from filenames.
 - The effect of histogram matching was tested after the main results were known, with few reference images.
 - APTOS and Messidor-2 labels were produced under different procedures.
 
@@ -55,4 +55,3 @@ Neither dataset is redistributed here. APTOS 2019 is available from the Kaggle c
 ## License
 
 MIT for the code. The datasets are governed by their own licences.
-

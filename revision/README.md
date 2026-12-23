@@ -76,6 +76,32 @@ Checkpoints (about 64 MB each) are not in this archive and are supplied as separ
 ## matching/ and labels/
 
 `matching/pred_*.csv` holds per-image predictions of the saved models with and without histogram matching,
-from a CPU run of `labels/final_checks_source.ipynb` (GPU assertion removed). `labels/label_comparison.json`
+from a CPU run (PyTorch 2.11.0+cpu, timm 1.0.30, albumentations 2.0.8). The executed notebook, with its outputs, is
+`matching/final_checks_cpu_executed.ipynb`. `labels/label_comparison.json`
 and `label_comparison_rows.csv` compare the Messidor-2 grades with `google-brain/messidor2-dr-grades`:
 1,744 of 1,744 identical; the four extra records there are ungradable.
+
+### Reference images used for matching
+
+| Run | Reference |
+|---|---|
+| `zeroshot_messidor_matched_original` | 5b32ece9c627.png |
+| `zeroshot_messidor_unmatched` | none |
+| `zeroshot_messidor_matched_alt1` | ba4e62c11cc0.png |
+| `zeroshot_messidor_matched_alt2` | 6b7cf869622a.png |
+| `zeroshot_messidor_matched_alt3` | e66ad813a508.png |
+| `armA_messidor_matched_original` | 06586082a24d.png |
+| `armA_messidor_unmatched` | none |
+| `armA_messidor_matched_alt1` | 9e2a8135f471.png |
+| `armA_messidor_matched_alt2` | 22ce8ef69357.png |
+| `armA_messidor_matched_alt3` | e62490b7d0e9.png |
+| `armB_aptos_unmatched` | none |
+| `armB_aptos_matched_original` | 20060407_40582_0200_PP.png |
+
+### Checkpoints (SHA-256)
+
+| File | SHA-256 |
+|---|---|
+| `armA_aptos_to_messidor_best.pt` | `a3eea94b984d127b9f9113f307cf4289b49ea3a671c43106e9121c30ac42e5fa` |
+| `armB_messidor_to_aptos_best.pt` | `a196bf2a39aae2767f66b0e73cdc35182b2d3983fd52a6ef76c68be98c11b649` |
+| `zeroshot_aptos_only_best.pt` | `d3beba274c6c9f80df1a6f780e64ae93843791a7d1232311382f26222f125d18` |

@@ -105,22 +105,22 @@ def report(df, name):
         "name": name,
         "n": n,
         "n_referable": npos,
-        "prevalence": round(npos / n, 4),
-        "qwk": round(qwk(t, p), 4),
-        "qwk_ci": [round(qlo, 4), round(qhi, 4)],
-        "linear_kappa": round(cohen_kappa_score(t, p, weights="linear", labels=LABELS), 4),
-        "accuracy": round(float(np.mean(t == p)), 4),
-        "accuracy_floor": round(acc_floor(t), 4),
-        "within_one": round(within1(t, p), 4),
-        "within_one_floor": round(within1_floor(t), 4),
-        "sensitivity": round(sens, 4),
-        "sensitivity_ci": [round(v, 4) for v in wilson(tp, npos)],
-        "specificity": round(spec, 4),
-        "specificity_ci": [round(v, 4) for v in wilson(tn, nneg)],
-        "auroc": round(float(roc_auc_score(yb, s)), 4),
-        "auroc_ci": [round(alo, 4), round(ahi, 4)],
-        "brier": round(brier(yb, s), 4),
-        "ece": round(ece(yb, s), 4),
+        "prevalence": round(npos / n, 6),
+        "qwk": round(qwk(t, p), 6),
+        "qwk_ci": [round(qlo, 6), round(qhi, 6)],
+        "linear_kappa": round(cohen_kappa_score(t, p, weights="linear", labels=LABELS), 6),
+        "accuracy": round(float(np.mean(t == p)), 6),
+        "accuracy_floor": round(acc_floor(t), 6),
+        "within_one": round(within1(t, p), 6),
+        "within_one_floor": round(within1_floor(t), 6),
+        "sensitivity": round(sens, 6),
+        "sensitivity_ci": [round(v, 6) for v in wilson(tp, npos)],
+        "specificity": round(spec, 6),
+        "specificity_ci": [round(v, 6) for v in wilson(tn, nneg)],
+        "auroc": round(float(roc_auc_score(yb, s)), 6),
+        "auroc_ci": [round(alo, 6), round(ahi, 6)],
+        "brier": round(brier(yb, s), 6),
+        "ece": round(ece(yb, s), 6),
         "counts": {"tp": tp, "fn": fn_, "tn": tn, "fp": fp},
         "confusion": confusion_matrix(t, p, labels=LABELS).tolist(),
     }
@@ -149,12 +149,12 @@ def gap(dfa, dfb, name, seed=RNG_SEED, nboot=NBOOT):
 
     return {
         "name": name,
-        "qwk_gap": round(qwk(ta, pa) - qwk(tb, pb), 4),
-        "qwk_gap_ci": [round(float(np.percentile(d, 2.5)), 4),
-                       round(float(np.percentile(d, 97.5)), 4)],
+        "qwk_gap": round(qwk(ta, pa) - qwk(tb, pb), 6),
+        "qwk_gap_ci": [round(float(np.percentile(d, 2.5)), 6),
+                       round(float(np.percentile(d, 97.5)), 6)],
         "frac_replicates_le_zero": round(float((d <= 0).mean()), 5),
-        "sens_gap": round(sd, 4),
-        "sens_gap_ci": [round(slo, 4), round(shi, 4)],
+        "sens_gap": round(sd, 6),
+        "sens_gap_ci": [round(slo, 6), round(shi, 6)],
     }
 
 
@@ -178,8 +178,8 @@ for _ in range(NBOOT):
     gaps_b.append(draw["armB_indomain"] - draw["armB_external"])
 diff = np.asarray(gaps_a) - np.asarray(gaps_b)
 out["gap_of_gaps"] = {
-    "observed": round(out["gaps"]["armA"]["qwk_gap"] - out["gaps"]["armB"]["qwk_gap"], 4),
-    "ci": [round(float(np.percentile(diff, 2.5)), 4), round(float(np.percentile(diff, 97.5)), 4)],
+    "observed": round(out["gaps"]["armA"]["qwk_gap"] - out["gaps"]["armB"]["qwk_gap"], 6),
+    "ci": [round(float(np.percentile(diff, 2.5)), 6), round(float(np.percentile(diff, 97.5)), 6)],
     "frac_le_zero": round(float((diff <= 0).mean()), 5),
 }
 
@@ -192,11 +192,11 @@ for arm, key in [("armA", "armA_external"), ("armB", "armB_external")]:
     anat[arm] = {
         "n_referable": int(len(ref)),
         "n_missed": int(len(missed)),
-        "missed_frac": round(len(missed) / len(ref), 4),
+        "missed_frac": round(len(missed) / len(ref), 6),
         "missed_with_p_ge2_below_0.1": int((missed.p_ge2 < 0.1).sum()),
         "missed_predicted_grade0": int((missed.y_pred == 0).sum()),
         "missed_undercall_2plus": int(((missed.y_true - missed.y_pred) >= 2).sum()),
-        "mean_p_ge2_on_missed": round(float(missed.p_ge2.mean()), 4),
+        "mean_p_ge2_on_missed": round(float(missed.p_ge2.mean()), 6),
     }
 out["missed_anatomy"] = anat
 
@@ -214,16 +214,16 @@ for arm, key in [("armA", "armA_external"), ("armB", "armB_external")]:
     meets = bool(np.any((tpr >= 0.80) & (spec >= 0.95)))
     sweep[arm] = {
         "meets_80_95": meets,
-        "at_sens80": {"threshold": round(float(thr[ok80[0]]), 4),
-                      "sensitivity": round(float(tpr[ok80[0]]), 4),
-                      "specificity": round(float(spec[ok80[0]]), 4)},
-        "at_sens90": {"threshold": round(float(thr[ok90[0]]), 4),
-                      "sensitivity": round(float(tpr[ok90[0]]), 4),
-                      "specificity": round(float(spec[ok90[0]]), 4)},
-        "youden": {"threshold": round(float(thr[j]), 4),
-                   "sensitivity": round(float(tpr[j]), 4),
-                   "specificity": round(float(spec[j]), 4)},
-        "max_spec_at_sens_ge_80": round(float(spec[ok80].max()), 4),
+        "at_sens80": {"threshold": round(float(thr[ok80[0]]), 6),
+                      "sensitivity": round(float(tpr[ok80[0]]), 6),
+                      "specificity": round(float(spec[ok80[0]]), 6)},
+        "at_sens90": {"threshold": round(float(thr[ok90[0]]), 6),
+                      "sensitivity": round(float(tpr[ok90[0]]), 6),
+                      "specificity": round(float(spec[ok90[0]]), 6)},
+        "youden": {"threshold": round(float(thr[j]), 6),
+                   "sensitivity": round(float(tpr[j]), 6),
+                   "specificity": round(float(spec[j]), 6)},
+        "max_spec_at_sens_ge_80": round(float(spec[ok80].max()), 6),
     }
 out["oracle_sweep"] = sweep
 
